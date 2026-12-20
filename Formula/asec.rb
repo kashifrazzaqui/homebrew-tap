@@ -1,7 +1,6 @@
 class Asec < Formula
   desc "Let AI coding agents use your API keys without ever seeing the raw values"
   homepage "https://github.com/kashifrazzaqui/asec"
-  version "0.1.0"
   license :cannot_represent
 
   on_macos do

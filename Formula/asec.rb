@@ -5,21 +5,21 @@ class Asec < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.1.0/asec-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "35070fa7da1c59cf375dea66b722ce7e9f7bb64a17a8b8b6d05c011c22d83b71"
+      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.2.0/asec-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "546869b5d41e3efa722782d1d366534165e3976b46173537c2a2d6daa0cc6cfe"
     else
-      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.1.0/asec-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b36a25fe81cb6421e5a598a062763580aab653ff7cd42caad427d85fe54f7404"
+      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.2.0/asec-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "c876675afde94e29c77ad622d85899a87422bcd1dcc621f1942e33c1ea5849ce"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.1.0/asec-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f3bab953773dd1c551cc728cf72331a4b7b4a6125a46dbbc6ec088bc431b3ff8"
+      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.2.0/asec-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1ac34b8f786d5f4cffd3844754f629f3d4cc2326b9c6ccf9a2185ae16c9648f5"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.1.0/asec-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8e78404dca4dd639d6f859d2deeca5f78a24b197f7722255bc7fb38767463fc5"
+      url "https://github.com/kashifrazzaqui/asec/releases/download/v0.2.0/asec-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e0ed440a1c50a72224266861ce5da0f07fca8dfa8d2b6d2a17291df1c71f9962"
     end
   end
 

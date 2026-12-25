@@ -5,21 +5,21 @@ class Mbx < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.1/mbx-v0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "86b1fc73f8f8362938a653030d607f7ad553b257b9261db60440c1caee1d2da1"
+      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.2/mbx-v0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "28ac318d16781cafaa87e12ffdbe9d1395c4749588e8399e00b5994dc3e9f117"
     else
-      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.1/mbx-v0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "1616f3b28f50dd7571204c8016aa94775ed932c372e23da538c0512440c6bb50"
+      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.2/mbx-v0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "215ab511dc641f3b01ad018fcdbe5d9ff89a3eee16eab147abd586139aad963c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.1/mbx-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e5d15aaf24658d87b1893d3f4f173c1b24d4a844d21f5522b7960953cd9a4505"
+      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.2/mbx-v0.1.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9f66d0ebdb6110e0fb495e2037908850c3770fca8f14cf0883ed276b4b61bc0c"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.1/mbx-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f49ee7e8b8e2c53bbf80ba2e0241784e6de6e819525d45bd803f108344bfa325"
+      url "https://github.com/kashifrazzaqui/mbx/releases/download/v0.1.2/mbx-v0.1.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d4f957a9000d81f5d7a2cec92f8a927099d71e9384f8dee9f7ef30ed810384fd"
     end
   end
 
